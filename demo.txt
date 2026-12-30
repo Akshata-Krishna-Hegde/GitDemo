@@ -1,1 +1,1 @@
-This is Git Demo. Rebase and fetch
+This is Git Demo repo. Rebase and fetch
