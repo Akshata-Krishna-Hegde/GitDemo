@@ -1,1 +1,1 @@
-This is Git Demo repo.
+This is Git Demo repo
